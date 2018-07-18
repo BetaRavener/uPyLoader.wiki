@@ -1,1 +1,4 @@
-Dummy
+### Can't connect to ESP via WiFi
+* First of all, WebREPL must be running. Since micropython 1.8.6, it's not running by default and needs to be turned on after flashing with `import webrepl_setup` command. You can use UART and uPyLoader terminal to set it up. For a more complete guide, see [this page](https://learn.adafruit.com/micropython-basics-esp8266-webrepl/access-webrepl).
+* If connecting via ESP access point, make sure the IP is `192.168.4.1` and port is `8266`.
+* If connecting via network ESP is connected to, you will need to determine what IP address was ESP assigned. You can use IP scanner utilities or information from router. The port stays `8266`.
