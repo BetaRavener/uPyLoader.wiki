@@ -11,7 +11,7 @@ If you are having problems downloading PyQt5 on Debian distro (Ubuntu, Mint,..),
 Another way to obtain PyQt5 is by [installing from source]( http://pyqt.sourceforge.net/Docs/PyQt5/installation.html#building-and-installing-from-source).
 
 ### Running under WSL2 (Windows Subsystem for Linux)
-If for a reason you'd like to run uPyLoader under WSL (already set-up environment, quickly validating changes work also in Linux, etc) the good news is it's possible, but you may run into issues. First, you'll need X Server service running on Windows. There are multiple options, I'm using [X410](). Even then when launching uPyLoader, you might get following error:
+If for a reason you'd like to run uPyLoader under WSL (already set-up environment, quickly validating changes work also in Linux, etc) the good news is it's possible, but you may run into issues. First, you'll need X Server service running on Windows. There are multiple options, I'm using [X410](https://x410.dev/). Even then when launching uPyLoader, you might get following error:
 ```
 python main.py
 qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
